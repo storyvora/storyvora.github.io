@@ -3,32 +3,28 @@
   <channel>
     <title>AOL Desktop Gold Article Directory</title>
     <link>https://saasfirsthelp.com/browsingarchivebooksaol</link>
-    <description>AOL Desktop Gold article and resource directory.</description>
+    <description>AOL Desktop Gold article directory covering downloads, installation, reinstallation, sign-in, and troubleshooting.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
 
     <item>
-      <title>AOL Desktop Gold Knowledge Directory</title>
+      <title>AOL Desktop Gold Article Directory</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol</guid>
-      <description>AOL Desktop Gold Knowledge Directory</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AOL Desktop Gold Article Directory</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Article</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article</guid>
+      <description>AOL Desktop Gold article collection</description>
     </item>
 
     <item>
       <title>AOL Desktop Gold Articles</title>
-      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article</link>
-      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article</guid>
-      <description>AOL Desktop Gold Articles</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-
-    <item>
-      <title>AOL Desktop Gold Article Collection</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles</guid>
-      <description>AOL Desktop Gold Article Collection</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AOL Desktop Gold articles collection</description>
     </item>
 
     <item>
@@ -36,7 +32,6 @@
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/reinstall-aol-desktop-gold-current-member</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/reinstall-aol-desktop-gold-current-member</guid>
       <description>Reinstall AOL Desktop Gold Current Member</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
 
     <item>
@@ -44,50 +39,322 @@
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member</guid>
       <description>AOL Desktop Gold Reinstall Current Member</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
     </item>
 
     <item>
-      <title>AOL Downloads for Existing Members – AOL Gold Not Appearing After Sign In</title>
+      <title>AOL Downloads for Existing Members: AOL Gold Not Appearing After Signing In</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-aol-gold-not-appearing-after-signing-in-to-an-existing-account</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-aol-gold-not-appearing-after-signing-in-to-an-existing-account</guid>
-      <description>AOL Downloads for Existing Members – AOL Gold Not Appearing After Sign In</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Troubleshoot AOL Gold downloads not appearing after account sign-in.</description>
     </item>
 
     <item>
-      <title>AOL Desktop Gold Reinstall Not Working – Missing or Damaged Files</title>
+      <title>AOL Desktop Gold Reinstall Not Working When Installation Files Are Missing or Damaged</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member-not-working-when-installation-files-are-missing-or-damaged</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member-not-working-when-installation-files-are-missing-or-damaged</guid>
-      <description>AOL Desktop Gold Reinstall Not Working – Missing or Damaged Files</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Information about missing or damaged AOL Desktop Gold installation files.</description>
     </item>
 
     <item>
-      <title>How to Install and Reinstall AOL Desktop Gold After Computer Recovery</title>
+      <title>How to Install and Reinstall AOL Desktop Gold After a Computer Recovery</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-install-and-reinstall-aol-desktop-gold-current-member-after-a-computer-recovery</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-install-and-reinstall-aol-desktop-gold-current-member-after-a-computer-recovery</guid>
-      <description>How to Install and Reinstall AOL Desktop Gold After Computer Recovery</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Installation and reinstallation guidance after computer recovery.</description>
     </item>
 
     <item>
-      <title>How to Sign In to AOL Desktop Gold and Troubleshoot Account Access</title>
+      <title>How to Sign In to AOL Desktop Gold and Troubleshoot Account Access Problems</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-sign-in-to-aol-desktop-gold-and-troubleshoot-common-account-access-problems</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-sign-in-to-aol-desktop-gold-and-troubleshoot-common-account-access-problems</guid>
-      <description>How to Sign In to AOL Desktop Gold and Troubleshoot Account Access</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AOL Desktop Gold sign-in and account troubleshooting information.</description>
     </item>
 
     <item>
-      <title>How to Install an Existing AOL Gold Account</title>
+      <title>How to Install an Existing AOL Gold Account and Complete Desktop Setup</title>
       <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-install-an-existing-aol-gold-account-and-complete-the-desktop-setup-process</link>
       <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-install-an-existing-aol-gold-account-and-complete-the-desktop-setup-process</guid>
-      <description>How to Install an Existing AOL Gold Account</description>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Guidance for installing an existing AOL Gold account.</description>
     </item>
 
-    <!-- Continue the remaining 41 URLs using the same <item> structure.
-         Keep one blank line between each item. -->
+    <item>
+      <title>How to Download and Reinstall AOL Desktop Gold as a Current Member on Windows</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-and-reinstall-aol-desktop-gold-as-a-current-member-on-windows</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-and-reinstall-aol-desktop-gold-as-a-current-member-on-windows</guid>
+      <description>Download and reinstallation information for Windows.</description>
+    </item>
+
+    <item>
+      <title>How to Install AOL on This Computer Using Available AOL Software Resources</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-install-aol-on-this-computer-using-available-official-aol-software-resources</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-install-aol-on-this-computer-using-available-official-aol-software-resources</guid>
+      <description>AOL installation information and available software resources.</description>
+    </item>
+
+    <item>
+      <title>How to Download AOL Desktop Gold for Existing Members</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-aol-desktop-gold-existing-member-and-prepare-windows-for-installation</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-aol-desktop-gold-existing-member-and-prepare-windows-for-installation</guid>
+      <description>Download preparation and Windows installation guidance.</description>
+    </item>
+
+    <item>
+      <title>How to Access AOL Gold Downloads for Existing Members</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-access-aol-gold-downloads-for-existing-members-using-your-current-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-access-aol-gold-downloads-for-existing-members-using-your-current-account</guid>
+      <description>Information about accessing AOL Gold downloads through an existing account.</description>
+    </item>
+
+    <item>
+      <title>How to Find AOL Downloads for Existing Members</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-find-aol-downloads-for-existing-members-through-official-aol-resources</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-find-aol-downloads-for-existing-members-through-official-aol-resources</guid>
+      <description>Guidance for finding AOL download resources.</description>
+    </item>
+
+    <item>
+      <title>How to Download AOL Gold Desktop with an Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-aol-gold-desktop-with-an-existing-account-and-check-available-options</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-download-aol-gold-desktop-with-an-existing-account-and-check-available-options</guid>
+      <description>AOL Gold desktop download options for existing accounts.</description>
+    </item>
+
+    <item>
+      <title>How to Reinstall AOL Desktop Gold and Restore Your Existing Application</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-reinstall-aol-desktop-gold-current-member-and-restore-your-existing-application</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/how-to-reinstall-aol-desktop-gold-current-member-and-restore-your-existing-application</guid>
+      <description>Reinstallation guidance for restoring AOL Desktop Gold.</description>
+    </item>
+
+    <item>
+      <title>AOL Downloads for Current Members: Account Access, Installation and Recovery</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-current-members-with-helpful-information-about-account-access-installation-and-recovery</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-current-members-with-helpful-information-about-account-access-installation-and-recovery</guid>
+      <description>Account access, installation and recovery information for current members.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Existing Account Installation Guide</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-existing-account-installation-guide-for-users-restoring-their-previous-desktop-experience</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-existing-account-installation-guide-for-users-restoring-their-previous-desktop-experience</guid>
+      <description>Existing account installation and desktop restoration guide.</description>
+    </item>
+
+    <item>
+      <title>AOL Gold Desktop Download Options for Existing Account Holders</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-options-for-existing-account-holders-moving-to-a-replacement-computer</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-options-for-existing-account-holders-moving-to-a-replacement-computer</guid>
+      <description>Download options when moving to a replacement computer.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Reinstallation After Windows Updates or File Damage</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstallation-for-existing-members-after-windows-updates-or-application-file-damage</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstallation-for-existing-members-after-windows-updates-or-application-file-damage</guid>
+      <description>Reinstallation guidance after Windows updates or application file damage.</description>
+    </item>
+
+    <item>
+      <title>Downloads and Installs AOL for Existing Members</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/downloads-and-installs-aol-existing-members-with-guidance-for-finding-official-software-resources</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/downloads-and-installs-aol-existing-members-with-guidance-for-finding-official-software-resources</guid>
+      <description>Download and installation resource guidance for existing members.</description>
+    </item>
+
+    <item>
+      <title>Install and Reinstall AOL Desktop Gold Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/install-and-reinstall-aol-desktop-gold-current-member-with-practical-steps-for-application-recovery</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/install-and-reinstall-aol-desktop-gold-current-member-with-practical-steps-for-application-recovery</guid>
+      <description>Practical AOL Desktop Gold installation and recovery guidance.</description>
+    </item>
+
+    <item>
+      <title>Download and Install AOL Desktop Gold Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/download-and-install-aol-desktop-gold-current-member-with-account-verification-and-windows-setup-guidance</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/download-and-install-aol-desktop-gold-current-member-with-account-verification-and-windows-setup-guidance</guid>
+      <description>Account verification and Windows setup guidance.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Sign In Guide for Returning Users</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-sign-in-guide-for-returning-users-who-need-help-accessing-their-desktop-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-sign-in-guide-for-returning-users-who-need-help-accessing-their-desktop-account</guid>
+      <description>Sign-in guidance for returning AOL Desktop Gold users.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Reinstall After an Unexpected Computer Change</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-after-an-unexpected-computer-change-with-existing-member-account-access</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-after-an-unexpected-computer-change-with-existing-member-account-access</guid>
+      <description>Reinstallation information after an unexpected computer change.</description>
+    </item>
+
+    <item>
+      <title>Install Existing AOL Gold Account on Windows</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/install-existing-aol-gold-account-with-helpful-guidance-for-restoring-desktop-application-access-on-windows</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/install-existing-aol-gold-account-with-helpful-guidance-for-restoring-desktop-application-access-on-windows</guid>
+      <description>Guidance for restoring desktop application access on Windows.</description>
+    </item>
+
+    <item>
+      <title>AOL Gold Desktop Download and Install Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-and-install-existing-account-windows-setup-complete-your-desktop-installation</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-and-install-existing-account-windows-setup-complete-your-desktop-installation</guid>
+      <description>Existing account download and Windows installation information.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Download and Reinstall Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-download-reinstall-current-member-software-recovery-resolve-missing-application-files</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-download-reinstall-current-member-software-recovery-resolve-missing-application-files</guid>
+      <description>Software recovery guidance for missing application files.</description>
+    </item>
+
+    <item>
+      <title>Install AOL on This Computer: Desktop Setup Instructions</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/install-aol-on-this-computer-desktop-setup-follow-the-available-aol-installation-instructions</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/install-aol-on-this-computer-desktop-setup-follow-the-available-aol-installation-instructions</guid>
+      <description>AOL desktop setup and installation instructions.</description>
+    </item>
+
+    <item>
+      <title>Download AOL Desktop Gold Existing Member Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/download-aol-desktop-gold-existing-member-account-verification-review-available-download-options</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/download-aol-desktop-gold-existing-member-account-verification-review-available-download-options</guid>
+      <description>Account verification and available download options.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Download Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-download-existing-account-software-access-complete-your-installation-process</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-download-existing-account-software-access-complete-your-installation-process</guid>
+      <description>Existing account software access and installation guidance.</description>
+    </item>
+
+    <item>
+      <title>AOL Downloads for Existing Members: Restore Your Familiar Application</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-aol-gold-desktop-setup-restore-your-familiar-application</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-aol-gold-desktop-setup-restore-your-familiar-application</guid>
+      <description>AOL Gold desktop setup and application restoration information.</description>
+    </item>
+
+    <item>
+      <title>AOL Downloads for Existing Members: Available Software Options</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-account-resources-explore-available-aol-software-options</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-downloads-for-existing-members-account-resources-explore-available-aol-software-options</guid>
+      <description>Explore available AOL software options and account resources.</description>
+    </item>
+
+    <item>
+      <title>AOL Gold Desktop Download Existing Account Member Access</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-existing-account-member-access-find-available-software-installation-options</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-gold-desktop-download-existing-account-member-access-find-available-software-installation-options</guid>
+      <description>Find available software installation options for existing accounts.</description>
+    </item>
+
+    <item>
+      <title>Reinstall AOL Desktop Gold Current Member Installation Guide</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/reinstall-aol-desktop-gold-current-member-installation-guide-recover-existing-account-setup</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/reinstall-aol-desktop-gold-current-member-installation-guide-recover-existing-account-setup</guid>
+      <description>Installation guide for recovering an existing account setup.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Reinstall Current Member Application Recovery</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member-application-recovery-restore-desktop-access-on-windows-computer</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/article/aol-desktop-gold-reinstall-current-member-application-recovery-restore-desktop-access-on-windows-computer</guid>
+      <description>Application recovery and desktop access restoration on Windows.</description>
+    </item>
+
+    <item>
+      <title>Install and Reinstall AOL Desktop Gold Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-and-reinstall-aol-desktop-gold-current-member</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-and-reinstall-aol-desktop-gold-current-member</guid>
+      <description>Install and reinstall AOL Desktop Gold for current members.</description>
+    </item>
+
+    <item>
+      <title>Download and Install AOL Desktop Gold Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/download-and-install-aol-desktop-gold-current-member</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/download-and-install-aol-desktop-gold-current-member</guid>
+      <description>Download and installation guidance for AOL Desktop Gold.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Sign In</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-sign-in</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-sign-in</guid>
+      <description>AOL Desktop Gold sign-in information.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Reinstall</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-reinstall</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-reinstall</guid>
+      <description>AOL Desktop Gold reinstallation information.</description>
+    </item>
+
+    <item>
+      <title>Install Existing AOL Gold Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-existing-aol-gold-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-existing-aol-gold-account</guid>
+      <description>Installation information for an existing AOL Gold account.</description>
+    </item>
+
+    <item>
+      <title>AOL Gold Desktop Download and Install Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-gold-desktop-download-and-install-existing-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-gold-desktop-download-and-install-existing-account</guid>
+      <description>Download and installation information for existing accounts.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Download Reinstall Current Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-download-reinstall-current-member</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-download-reinstall-current-member</guid>
+      <description>Download and reinstallation information for current members.</description>
+    </item>
+
+    <item>
+      <title>Install AOL on This Computer</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-aol-on-this-computer</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/install-aol-on-this-computer</guid>
+      <description>Information about installing AOL on this computer.</description>
+    </item>
+
+    <item>
+      <title>Download AOL Desktop Gold Existing Member</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/download-aol-desktop-gold-existing-member</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/download-aol-desktop-gold-existing-member</guid>
+      <description>Download information for existing AOL Desktop Gold members.</description>
+    </item>
+
+    <item>
+      <title>AOL Desktop Gold Download Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-download-existing-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-desktop-gold-download-existing-account</guid>
+      <description>Download information for existing AOL Desktop Gold accounts.</description>
+    </item>
+
+    <item>
+      <title>AOL Downloads for Existing Members AOL Gold</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-downloads-for-existing-members-aol-gold</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-downloads-for-existing-members-aol-gold</guid>
+      <description>AOL Gold download information for existing members.</description>
+    </item>
+
+    <item>
+      <title>AOL Downloads for Existing Members</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-downloads-for-existing-members</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-downloads-for-existing-members</guid>
+      <description>Download resources for existing AOL members.</description>
+    </item>
+
+    <item>
+      <title>AOL Gold Desktop Download Existing Account</title>
+      <link>https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-gold-desktop-download-existing-account</link>
+      <guid isPermaLink="true">https://saasfirsthelp.com/browsingarchivebooksaol/articles/aol-gold-desktop-download-existing-account</guid>
+      <description>AOL Gold desktop download information for existing accounts.</description>
+    </item>
+
   </channel>
 </rss>
