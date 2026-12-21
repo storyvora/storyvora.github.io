@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storyvora.github.io/sitemap.xml
